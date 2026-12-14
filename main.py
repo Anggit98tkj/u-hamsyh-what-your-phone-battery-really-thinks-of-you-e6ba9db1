@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    'You saw 20%, said "five more minutes," watched forty reels, '
-    "and now I'm at 3% holding your only train ticket hostage."
+    "I'm at 3%: your 'five more minutes' at 20% bought forty reels, "
+    "and now your train ticket dies with me."
 )
 
 
