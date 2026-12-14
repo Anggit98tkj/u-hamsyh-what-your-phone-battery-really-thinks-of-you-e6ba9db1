@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "I'm at 3%: your 'five more minutes' at 20% bought forty reels, "
-    "and now your train ticket dies with me."
+    "I'm at 3% because you scrolled reels beside a charger for an hour, "
+    "apparently believing optimism was a power source."
 )
 
 
